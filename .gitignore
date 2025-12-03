@@ -1,0 +1,14 @@
+# Ignorar entorno virtual
+venv/
+env/
+
+# Ignorar archivos compilados y caché
+__pycache__/
+*.py[cod]
+
+# Ignorar base de datos local (si usaras sqlite)
+db.sqlite3
+
+# Ignorar archivos de imágenes subidas (opcional, pero recomendado)
+media/
+
